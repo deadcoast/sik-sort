@@ -1,6 +1,0 @@
-rich<14.0.0,>=13.0.0
-pyyaml<7.0.0,>=6.0.0
-
-[dev]
-pytest>=7.0.0
-hypothesis>=6.0.0
